@@ -32,9 +32,9 @@
     <td width="50%" align="left">
       <h3>🧠 Core Engineering Domains</h3>
       <ul>
-        <li><b>Local AI & RAG:</b> Building context-aware retrieval pipelines using Ollama and Vector Databases.</li>
+        <li><b>Local AI & Hybrid RAG:</b> Project-aware context engines combining FAISS vector search with BM25 lexical ranking.</li>
         <li><b>Async Concurrency & Workloads:</b> High-throughput dual-engine task pools for multithreading & multiprocessing.</li>
-        <li><b>Mobile & Backend:</b> Flutter/Dart cross-platform frontends paired with robust Python/Flask backends.</li>
+        <li><b>Deterministic AI Routing:</b> Classification pipelines routing developer intent to optimal execution providers.</li>
       </ul>
     </td>
   </tr>
@@ -45,15 +45,17 @@
 ## 🛠️ Comprehensive Tech Stack & Ecosystem
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vector_DB-FF6F00?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-4CAF50?style=for-the-badge&logo=googlesheets&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-Local_LLM-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hybrid_RAG-Dense%2BBM25-FF6F00?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-Vector_Search-4CAF50?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/Model_Router-Deterministic-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-Protocol-2088FF?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Async_Concurrency-FF4500?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/SHA_256-E53935?style=for-the-badge&logo=letsencrypt&logoColor=white" />
@@ -67,28 +69,37 @@
 
 ## 🌟 Featured Architecture & Flagship Systems
 
+### 🤖 **[Codemaster-AI](https://github.com/sharfuddin18/Codemaster-Ai)** — *Local-First, Project-Aware AI Coding Engine*
+> A terminal-first, local-first AI developer workspace engineered for repository-scale code intelligence, task classification, hybrid retrieval, and evidence-driven patch verification.
+
+- **Developer Workflow Pipeline:** `Developer Intent ➔ Task Classification ➔ Model Router ➔ Hybrid RAG ➔ Patch Generation ➔ Evidence Verification`
+- **Deterministic Task & Model Routing:** Built around a single authoritative routing boundary (`TaskClassifier` ➔ `ModelRouter` ➔ `LLMFactory`) to dynamically evaluate task complexity and map prompts to the optimal provider (Ollama / Local LLMs).
+- **Hybrid Retrieval Architecture:** Integrates **Dense Vector Embeddings** (`all-MiniLM-L6-v2` via FAISS) with **BM25 Lexical Search** for persistent, hash-based incremental indexing of local codebases.
+- **Safe Patching & Provenance:** Executes safe diff validation with path-traversal protection, conflict handling, and inspectable provenance tracing context directly back to retrieved sources.
+- **Multi-Interface Access:** Features unified backend architecture accessible via **FastAPI REST endpoints**, **Textual/Rich CLI/TUI interfaces**, and **MCP (Model Context Protocol)** tools.
+
+---
+
 ### 🎬 **[EditNova AI Pro](https://github.com/sharfuddin18/editnova-ai-pro)** — *AI-Powered All-in-One Editor*
 > An advanced, AI-driven editing suite designed for seamless media manipulation, text-to-speech, speech-to-text workflows, and generative media execution.
-* **Frontend Architecture:** Cross-platform Flutter (Dart) mobile UI utilizing custom Montserrat typography systems and Lottie animation bundles.
-* **Backend Core:** High-performance Python (Flask) engine managing secure user authentication and asset processing.
-* **REST API Endpoints:** * `GET /api/usage` — Real-time AI token tracking and consumption reporting.
-  * `POST /api/toggle-feature` — Dynamic switching of active AI editing capabilities.
-  * `POST /api/login` — Secure token-based user authentication.
+
+- **Frontend Architecture:** Cross-platform Flutter (Dart) mobile UI utilizing custom Montserrat typography systems and Lottie animation bundles.
+- **Backend Core:** High-performance Python (Flask) engine managing secure user authentication and asset processing.
+- **REST API Endpoints:** 
+  - `GET /api/usage` — Real-time AI token tracking and consumption reporting.
+  - `POST /api/toggle-feature` — Dynamic switching of active AI editing capabilities.
+  - `POST /api/login` — Secure token-based user authentication.
+
+---
 
 ### ⚡ **[py-taskpool](https://github.com/sharfuddin18/py-taskpool)** — *Asynchronous Dual-Engine Concurrency Framework*
 > An asynchronous dual-engine task execution pool built in Python featuring automatic retry backoff, fault isolation, and automated GitHub Actions CI testing.
-* **Dual-Engine Architecture:** Seamlessly toggles between `ThreadPoolExecutor` for network/disk I/O and `ProcessPoolExecutor` to bypass the GIL for CPU-bound multi-core computation.
-* **Resilience & Fault Isolation:** Implements exponential/linear backoff logic (`submit_with_retry`) with isolated fault handling to aggregate execution states without crashing worker threads.
-* **Zero External Dependencies:** Native Python implementation fully tested using `pytest` and continuous integration pipelines.
 
-### 🤖 **CodeMaster AI & Local RAG Pipelines**
-> Intelligent localized AI infrastructure leveraging **Ollama** and **Vector Databases** to execute context-aware retrieval-augmented generation (RAG) and automated codebase reasoning without external cloud latency.
+- **Dual-Engine Architecture:** Seamlessly toggles between `ThreadPoolExecutor` for network/disk I/O and `ProcessPoolExecutor` to bypass the GIL for CPU-bound multi-core computation.
+- **Resilience & Fault Isolation:** Implements exponential/linear backoff logic (`submit_with_retry`) with isolated fault handling to aggregate execution states without crashing worker threads.
+- **Zero External Dependencies:** Native Python implementation fully tested using `pytest` and continuous integration pipelines.
 
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=200&section=header&text=Ali%20Heydari&fontSize=60&fontColor=fff&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20AI%20Systems%20%26%20Edge%20ML%20%7C%20Rust&descAlignY=58&descSize=18&animation=fadeIn" />
-
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="900">
+---
 
 ### 🔒 **Secure Systems, CI/CD & SHA-256 Validation**
 > Production-ready backend frameworks featuring automated script execution, rigorous endpoint verification, and cryptographic hash verification using **SHA-256** protocols.
@@ -144,6 +155,5 @@
     </a>
   </p>
   
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
 </div>
