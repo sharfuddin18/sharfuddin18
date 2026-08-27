@@ -33,8 +33,8 @@
       <h3>🧠 Core Engineering Domains</h3>
       <ul>
         <li><b>Local AI & RAG:</b> Building context-aware retrieval pipelines using Ollama and Vector Databases.</li>
+        <li><b>Async Concurrency & Workloads:</b> High-throughput dual-engine task pools for multithreading & multiprocessing.</li>
         <li><b>Mobile & Backend:</b> Flutter/Dart cross-platform frontends paired with robust Python/Flask backends.</li>
-        <li><b>Security & CI/CD:</b> Automated test suites, SHA-256 validation, and secure RESTful endpoints.</li>
       </ul>
     </td>
   </tr>
@@ -54,6 +54,8 @@
   <img src="https://img.shields.io/badge/Vector_DB-FF6F00?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-4CAF50?style=for-the-badge&logo=googlesheets&logoColor=white" />
   <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Async_Concurrency-FF4500?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/SHA_256-E53935?style=for-the-badge&logo=letsencrypt&logoColor=white" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=postman&logoColor=white" />
@@ -65,14 +67,19 @@
 
 ## 🌟 Featured Architecture & Flagship Systems
 
-### 🎬 **[EditNova AI Pro](https://github.com/sharfuddin18)** — *AI-Powered All-in-One Editor*
+### 🎬 **[EditNova AI Pro](https://github.com/sharfuddin18/editnova-ai-pro)** — *AI-Powered All-in-One Editor*
 > An advanced, AI-driven editing suite designed for seamless media manipulation, text-to-speech, speech-to-text workflows, and generative media execution.
 * **Frontend Architecture:** Cross-platform Flutter (Dart) mobile UI utilizing custom Montserrat typography systems and Lottie animation bundles.
 * **Backend Core:** High-performance Python (Flask) engine managing secure user authentication and asset processing.
-* **REST API Endpoints:** 
-  * `GET /api/usage` — Real-time AI token tracking and consumption reporting.
+* **REST API Endpoints:** * `GET /api/usage` — Real-time AI token tracking and consumption reporting.
   * `POST /api/toggle-feature` — Dynamic switching of active AI editing capabilities.
   * `POST /api/login` — Secure token-based user authentication.
+
+### ⚡ **[py-taskpool](https://github.com/sharfuddin18/py-taskpool)** — *Asynchronous Dual-Engine Concurrency Framework*
+> An asynchronous dual-engine task execution pool built in Python featuring automatic retry backoff, fault isolation, and automated GitHub Actions CI testing.
+* **Dual-Engine Architecture:** Seamlessly toggles between `ThreadPoolExecutor` for network/disk I/O and `ProcessPoolExecutor` to bypass the GIL for CPU-bound multi-core computation.
+* **Resilience & Fault Isolation:** Implements exponential/linear backoff logic (`submit_with_retry`) with isolated fault handling to aggregate execution states without crashing worker threads.
+* **Zero External Dependencies:** Native Python implementation fully tested using `pytest` and continuous integration pipelines.
 
 ### 🤖 **CodeMaster AI & Local RAG Pipelines**
 > Intelligent localized AI infrastructure leveraging **Ollama** and **Vector Databases** to execute context-aware retrieval-augmented generation (RAG) and automated codebase reasoning without external cloud latency.
@@ -82,7 +89,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=200&section=header&text=Ali%20Heydari&fontSize=60&fontColor=fff&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20AI%20Systems%20%26%20Edge%20ML%20%7C%20Rust&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="900">
-
 
 ### 🔒 **Secure Systems, CI/CD & SHA-256 Validation**
 > Production-ready backend frameworks featuring automated script execution, rigorous endpoint verification, and cryptographic hash verification using **SHA-256** protocols.
